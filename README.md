@@ -17,7 +17,7 @@
 
 # Plasmod
 
-> Note: details are now available at supplementary material.pdf
+> Note: details for VLDB reviewers are now available at supplementary material.pdf
 
 ## What is Plasmod?
 
