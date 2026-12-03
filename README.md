@@ -17,6 +17,8 @@
 
 # Plasmod
 
+> Note: details are now available at supplementary material.pdf
+
 ## What is Plasmod?
 
 [Plasmod](https://github.com/CodeSoul-co/Plasmod) is an open-source **agent-native database** designed for AI applications and multi-agent systems. It provides the memory and retrieval infrastructure that AI agents need to maintain context, track state evolution, and retrieve structured evidence across long-running workflows.
