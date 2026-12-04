@@ -17,7 +17,7 @@
 
 # Plasmod
 
-> Note: more details of the paper are now available at [supplementary material](https://github.com/CodeSoul-co/Plasmod/supplementary material.pdf)
+> Note: more details of the paper are now available at supplementary material.pdf
 
 ## What is Plasmod?
 
