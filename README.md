@@ -17,7 +17,7 @@
 
 # Plasmod
 
-> Note: more details of the paper are now available at [supplementary material.pdf](supplementary%20material.pdf)
+[Paper (arXiv:2612.07772)](https://arxiv.org/abs/2612.07772) · [Supplementary material](supplementary%20material.pdf) · [Citation](#citation)
 
 ## What is Plasmod?
 
@@ -342,6 +342,22 @@ The server listens on `127.0.0.1:19530` by default. Override with `PLASMOD_HTTP_
 |---------|--------------|-------------|
 | **Plasmod Open Source** | Available now | The community edition in this repository. Parts of its foundational module structure are derived from the open-source architecture of [Milvus](https://github.com/milvus-io/milvus). |
 | **Plasmod Cloud** | Coming soon | A fully independently developed, cloud-based commercial edition designed for managed production workloads. |
+
+## Citation
+
+If you use Plasmod in your research, please cite [the Plasmod paper](https://arxiv.org/abs/2612.07772).
+
+```bibtex
+@misc{duan2026plasmodagentnativedatabaseeventderived,
+      title={Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence},
+      author={Zhenke Duan and Yongsheng Yang and Bo Hu and Fanghen Li and Xiaochuan Ding and Qianlong Xia and Furui Shen and Jianbin Qin and Huiju Wang and Xinyuan Song and Hanwen Ning},
+      year={2026},
+      eprint={2612.07772},
+      archivePrefix={arXiv},
+      primaryClass={cs.DB},
+      url={https://arxiv.org/abs/2612.07772},
+}
+```
 
 ## License
 

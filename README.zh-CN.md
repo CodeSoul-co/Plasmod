@@ -17,6 +17,8 @@
 
 # Plasmod
 
+[论文 (arXiv:2612.07772)](https://arxiv.org/abs/2612.07772) · [补充材料](supplementary%20material.pdf) · [引用](#引用)
+
 ## Plasmod 是什么？
 
 [Plasmod](https://github.com/CodeSoul-co/Plasmod) 是一款开源的 **Agent 原生数据库**，专为 AI 应用和多智能体系统设计。它为 AI Agent 提供记忆与检索基础设施，帮助 Agent 维护上下文、追踪状态演化，并在长期运行的工作流中检索结构化证据。
@@ -330,6 +332,22 @@ make dev
 |------|------|------|
 | **Plasmod 开源版** | 已发布 | 即本仓库提供的社区版本，其中部分基础模块的结构来源于 [Milvus](https://github.com/milvus-io/milvus) 的开源架构。 |
 | **Plasmod Cloud** | 即将推出 | 面向托管式生产工作负载、完全自主研发的云端商业版本。 |
+
+## 引用
+
+如果你的研究使用了 Plasmod，请引用[这篇论文](https://arxiv.org/abs/2612.07772)。
+
+```bibtex
+@misc{duan2026plasmodagentnativedatabaseeventderived,
+      title={Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence},
+      author={Zhenke Duan and Yongsheng Yang and Bo Hu and Fanghen Li and Xiaochuan Ding and Qianlong Xia and Furui Shen and Jianbin Qin and Huiju Wang and Xinyuan Song and Hanwen Ning},
+      year={2026},
+      eprint={2612.07772},
+      archivePrefix={arXiv},
+      primaryClass={cs.DB},
+      url={https://arxiv.org/abs/2612.07772},
+}
+```
 
 ## 许可证
 

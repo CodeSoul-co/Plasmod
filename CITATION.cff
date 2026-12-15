@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use Plasmod in your research, please cite the Plasmod paper."
+type: software
+title: Plasmod
+authors:
+  - name: Plasmod contributors
+repository-code: "https://github.com/CodeSoul-co/Plasmod"
+license: MIT
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence"
+  authors:
+    - given-names: Zhenke
+      family-names: Duan
+    - given-names: Yongsheng
+      family-names: Yang
+    - given-names: Bo
+      family-names: Hu
+    - given-names: Fanghen
+      family-names: Li
+    - given-names: Xiaochuan
+      family-names: Ding
+    - given-names: Qianlong
+      family-names: Xia
+    - given-names: Furui
+      family-names: Shen
+    - given-names: Jianbin
+      family-names: Qin
+    - given-names: Huiju
+      family-names: Wang
+    - given-names: Xinyuan
+      family-names: Song
+    - given-names: Hanwen
+      family-names: Ning
+  year: 2026
+  doi: "10.48550/arXiv.2612.07772"
+  url: "https://arxiv.org/abs/2612.07772"
